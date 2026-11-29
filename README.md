@@ -1,10 +1,12 @@
 # First Java CRUD REST
 
-Student: **Assil Sediri — 73476**  
-Course: Team Project – IT  
+Student: **Assil Sediri — 73476**
+
+Course: Team Project – IT
+
 Application version: **1.0.0**
 
-A Java 17 / Spring Boot customer REST API. Customer records are stored in a local H2 database and survive application restarts. This is a new application; there was no existing graphical interface to preserve. The included browser page is an API demonstration tool using the same application data.
+A Java 17 / Spring Boot customer REST API. Customer records are stored in a local H2 database configured to retain data across application restarts. This is a new standalone implementation; previous repositories are unchanged. The included browser page is an API demonstration tool using the same application data.
 
 ## Run locally
 
