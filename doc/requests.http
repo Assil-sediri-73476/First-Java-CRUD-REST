@@ -1,0 +1,41 @@
+@baseUrl = http://localhost:8080
+@customerId = 1
+
+### Application information
+GET {{baseUrl}}/api/info
+
+### All customers
+GET {{baseUrl}}/api/customers
+
+### Create (copy returned id into customerId above)
+POST {{baseUrl}}/api/customers
+Content-Type: application/json
+
+{"firstName":"John","lastName":"Smith","email":"john@example.com"}
+
+### Get one
+GET {{baseUrl}}/api/customers/{{customerId}}
+
+### Update
+PUT {{baseUrl}}/api/customers/{{customerId}}
+Content-Type: application/json
+
+{"firstName":"John","lastName":"Brown","email":"john.brown@example.com"}
+
+### Filter
+GET {{baseUrl}}/api/customers?name=John
+
+### Invalid customer (400)
+POST {{baseUrl}}/api/customers
+Content-Type: application/json
+
+{"firstName":"","lastName":"Smith","email":"invalid"}
+
+### Delete
+DELETE {{baseUrl}}/api/customers/{{customerId}}
+
+### Deleted customer (404)
+GET {{baseUrl}}/api/customers/{{customerId}}
+
+### Partner task: enable after the partner's PR is merged
+# GET {{baseUrl}}/api/customers/statistics
